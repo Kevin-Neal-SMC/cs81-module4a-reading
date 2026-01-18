@@ -1,3 +1,4 @@
+https://github.com/Kevin-Neal-SMC/cs81-module4a-reading
 // Weekly reading log
 const readingLog = [    // Array of objects
     { day: "Monday", book: "Dune", minutes: 30 },
